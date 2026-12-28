@@ -1,0 +1,5 @@
+# 依赖、日志与系统文件
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
